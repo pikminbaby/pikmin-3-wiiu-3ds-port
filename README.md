@@ -3,7 +3,8 @@
   <img src="images/title.png" width="600" alt="Pikmin 3 for New 3DS">
 </p>
 
-<h1 align="center">Pikmin 3 3DS</h1>
+<h1 align="center">Pikmin 3 3DS
+(Discord required)</h1>
 
 <p align="center">
   Pikmin 3 (Wii U) running natively on New 3DS.<br>
