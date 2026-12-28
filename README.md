@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="images/banner.png" width="600" alt="Pikmin 3 for New 3DS">
+  <img src="images/title.png" width="600" alt="Pikmin 3 for New 3DS">
 </p>
 
 <h1 align="center">Pikmin 3 3DS</h1>
